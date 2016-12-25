@@ -1,1 +1,0 @@
-This article will document the system design of CherryPy.
