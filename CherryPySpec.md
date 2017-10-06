@@ -196,7 +196,7 @@ The specification of application objects excludes calling syntax by design;
 their implementation, however, MAY include additional methods which are used
 to associate them with an HTTP request, and even initiate the handling of
 each request. For example, the reference implementation extends the spec
-by adding a __call__ method which acts as a "WSGI application interface";
+by adding a `__call__` method which acts as a "WSGI application interface";
 WSGI servers and middleware may then hand off request processing to such
 an application object by calling it.
 
@@ -644,7 +644,7 @@ easy extension, CherryPy implementations SHOULD use sets of namespace
 handlers exclusively for this task.
 
 Each handler in a set MUST be either a callable which takes a key and a
-value argument, or a Python 2.5-style context manager [1] whose __enter__
+value argument, or a Python 2.5-style context manager [1] whose `__enter__`
 method returns such a callable. The "key" argument MUST by a string, and
 that key MAY include further hierarchical delimiters (which the callable will
 parse on its own). The value's type and range are variable for each entry.
